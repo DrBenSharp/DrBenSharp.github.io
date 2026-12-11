@@ -1,5 +1,47 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ben Sharp | University of Leeds</title>
+  <meta name="description" content="Ben Sharp, Associate Professor in Mathematics at the University of Leeds. Research in geometric analysis, publications, talks and teaching.">
+  <style>
+    body {
+      max-width: 800px;
+      margin: 0 clamp(12px, 3vw, 32px) 3em;
+      font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      line-height: 1.4;
+      background: #CEE3F6;
+      color: #141b26;
+    }
+    h1 { margin: .55em 0 .45em; }
+    h2 { margin: 1.25em 0 .45em; font-size: 1.22em; }
+    a { color: #143e82; text-underline-offset: .13em; }
+    a:visited { color: #533575; }
+    a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+    .info {
+      display: grid;
+      grid-template-columns: minmax(0, 180px) minmax(min-content, 1fr) minmax(0, 180px);
+      align-items: start;
+      gap: 1em;
+    }
+    .info img { display: block; width: 100%; height: auto; }
+    .infotext { justify-self: center; overflow-wrap: anywhere; }
+    .infotext p { margin: 0 0 .55em; }
+    .infotext h2 { margin: 0 0 .15em; font-size: 1.12em; }
+    ul, ol { padding-left: 1.65em; margin-top: .5em; }
+    .resint { margin: 0; padding-left: 1.2em; }
+    main li { margin: 0 0 .35em; }
+    .pubs li { margin-bottom: .8em; padding-left: .25em; }
+    .paper { font-weight: bold; color: inherit; text-decoration: none; }
+    .paper:hover, .paper:focus-visible { text-decoration: underline; }
+    @media (max-width: 680px) {
+      .info { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1em; }
+      .info img { max-width: 180px; justify-self: center; }
+      .infotext { grid-column: 1 / -1; grid-row: 2; justify-self: start; }
+      .paper { text-decoration: underline; text-decoration-thickness: 1px; }
+    }
+  </style>
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -10,356 +52,179 @@
   ga('send', 'pageview');
 
 </script>
-  <head>
-    <title>Ben Sharp</title>
-    <style>
-      body {
-        font-family: Palatino, sans;
-        background-color: #CEE3F6;
-      }
-
-      .info {
-        width: 100%;
-        overflow: auto;
-        min-width: 600px;
-        max-width: 800px;
-      }
-
-      .info h1 {
-      max-width:800px
-      }
-
-      .image {
-        float: right;
-      }
-
-      .image img {
-        width: 180px;
-      }
-
-      .image1 {
-        float: left;
-      }
-
-      .image1 img {
-        width: 180px;
-      }
-      
-      .infotext {
-        float: left;
-        padding-left: 80px; 
-        width: 300px;
-      }
-      
-      .parentlist {
-        list-style: none;
-        margin: 0px;
-        padding-left: 5px;
-        padding-top:0px;
-      }
-
-      .infotext h3 {
-        margin: 0px;
-        margin-bottom: 3px;
-      }
-
-      .resint {
-        list-style: disc;
-      }
-
-      .address {
-        padding-bottom: 10px;
-      }
-
-      .infopara {
-        max-width:800px;
-      }
-
-      .pubs {
-      max-width:800px
-      }
-      .talks {
-      max-width:800px
-      }
-      .teaching {
-      max-width:800px
-      }
-      .events {
-      max-width:800px
-      }
-      
-    </style>
-  </head>
-  <body>
-    <div class='info'>
-      <h1>Ben Sharp</h1>
-      <div class="image">
-        <img src='IMG_3.JPG'/>
-      </div>
-
-      <div class="image1">
-        <img src='em1.jpg'/>
-      </div>
-            
+</head>
+<body>
+  <header>
+    <h1>Ben Sharp</h1>
+    <div class="info">
+      <img src="https://drbensharp.github.io/em1.jpg" alt="">
       <div class="infotext">
-        <ul class="parentlist">
-          <li style='padding-bottom: 10px;'>
-            <a> b.g.sharp@leeds.ac.uk </a>
-          </li>
-          <li class='address'>
-            School of Mathematics (11.08)<br/>
-            University of Leeds<br/>
-            Leeds, LS2 9JT <br/>
-            UK
-          </li>
-          <li>
-          <h3>Research Interests</h3>
-            <ul class="resint">
-              <li>
-                Partial Differential Equations
-              </li>
-              <li> Calculus of Variations
-              </li>
-              <li>
-                Geometric Analysis
-              </li>
-              <li>
-                Differential Geometry
-              </li>
-          </ul>
+        <p><a href="mailto:b.g.sharp@leeds.ac.uk">b.g.sharp@leeds.ac.uk</a></p>
+        <p>School of Mathematics (11.08)<br>
+          University of Leeds<br>
+          Leeds, LS2 9JT<br>
+          UK</p>
+        <h2>Research interests</h2>
+        <ul class="resint">
+          <li>Partial differential equations</li>
+          <li>Calculus of variations</li>
+          <li>Geometric analysis</li>
+          <li>Differential geometry</li>
         </ul>
       </div>
-  </div>
-  
-  <div class="infopara">
-    <p>
-    I'm an Associate Professor in Mathematics at the University of Leeds and the main focus of my research is related to PDE coming from geometry. In particular those associated with harmonic maps (and generalisations thereof), minimal submanifolds and Willmore surfaces. 
-    </p>
-  </div>
-  
-  <div class='pubs'>
-    <h3>Publications and Preprints</h3>
-    <p>
-      Look for my papers on the <a href='https://arxiv.org/find/math/1/au:+Sharp_Ben/0/1/0/all/0/1'>Arxiv</a> and <a href='https://scholar.google.co.uk/citations?user=CK4TbGgAAAAJ&hl=en'>Google Scholar.</a>
-    </p>
-    <ol reversed start="20">
-    <li>
-    <b>A Note on Moving Frames along Sobolev Maps and the Regularity of Weakly Harmonic Maps.</b> Joint with <a href='https://luigiappolloni.github.io/Luigi-Appolloni-s-Webpage/'>Luigi Appolloni</a> Proc. Amer. Math. Soc. 154 (2026), 1121--1132 
-    </li>  
-    <li>
-    <b>Index estimates for constant mean curvature surfaces in three-manifolds by energy comparison</b>. Joint with <a href='https://lseem.xyz/'>Luca Seemungal</a> J. Funct. Anal. 290.9 (2026), Paper No. 111375 
-    </li>
-    <li>
-    <b>Low-energy &alpha;-harmonic maps into the round sphere</b> Preprint 2024. 
-    </li>
-    <li>
-    <b>CMC hypersurfaces with bounded Morse index</b> Joint with <a href='http://www.math.utk.edu/~bourni/'>Theodora Bourni</a> and  <a href='https://nms.kcl.ac.uk/giuseppe.tinaglia/'>Giuseppe Tinaglia</a>. Journal f&uuml;r die reine und angewandte Mathematik (Crelles Journal), vol. 2022, no. 786, 2022, pp. 175--203. 
-    </li>
-    <li>
-    <b>&#321;ojasiewicz inequalities near simple bubble trees</b> Joint with <a href='https://sites.google.com/a/sns.it/andrea-malchiodi/home'>Andrea Malchiodi</a> and  <a href='https://www.maths.ox.ac.uk/people/melanie.rupflin'>Melanie Rupflin</a>. American Journal of Mathematics 146, no. 5 (2024): 1361--1397  
-    </li>
-    <li>
-    <b>Bubbling analysis and geometric convergence results for free boundary minimal surfaces</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a>, <a href='http://www.maths.qmul.ac.uk/~buzano/'>Reto Buzano</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a>. J. l'&Eacute;cole Polytechque - Math&eacute;matiques 6 (2019), 621--664 
-    </li>
-    <li>
-    <b>Geometric convergence results for closed minimal surfaces via bubbling analysis</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a>, <a href='http://www.maths.qmul.ac.uk/~buzano/'>Reto Buzano</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a>. Calc. Var. Partial Differential Equations 61 (2022), 61:25  
-    </li>
-    <li>
-    <b>Compactness analysis for free boundary minimal hypersurfaces.</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a>. Calc. Var. Partial Differential Equations 57 (2018), no. 1, 57:22
-    </li>
-    <li>
-    <b>A note on the index of closed minimal hypersurfaces of flat tori.</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a>. Proc. Amer. Math. Soc. 146 (2018), no. 1, 335--344 
-    </li>
-    <li>
-    <b>Index estimates for free boundary minimal hypersurfaces.</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a> Math. Ann. 370 (2018), no. 3-4, 1063--1078 
-    </li>
-    <li>
-    <b>Comparing the Morse index and the first Betti number of minimal hypersurfaces.</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a> J. Differential Geom. 108 (2018), no. 3, 379--410    </li>
-    <li>
-    <b>Qualitative and quantitative estimates for minimal hypersurfaces with bounded index and area.</b> Joint with <a href='http://www.maths.qmul.ac.uk/~buzano/'>Reto Buzano</a> Trans. Amer. Math. Soc. 370 (2018)  no. 6, 4373--4399    </li>
-     <li>
-    <b>Compactness of the space of minimal hypersurfaces with bounded volume and p-th Jacobi eigenvalue.</b> Joint with <a href='http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/'>Lucas Ambrozio</a> and <a href='https://people.math.ethz.ch/~ac/contact'>Alessandro Carlotto</a>. J. Geom. Anal. 26 (2016), no. 4, 2591--2601    </li>
-    <li>
-    <b>Smooth compactness of <i>f</i>-minimal hypersurfaces with bounded <i>f</i>-index.</b> Joint with <a href='http://buscatextual.cnpq.br/buscatextual/visualizacv.do?metodo=apresentar&id=K4735580D3'>Ezequiel Barbosa</a> and <a href='https://sites.google.com/site/yongweimath/'>Yong Wei</a>  Proc. Amer. Math. Soc. 145 (2017), no. 11, 4945--4961  
-    </li>
-    <li>
-        <b>Compactness of minimal hypersurfaces with bounded index.</b>  J. Differential Geom. 106 (2017), no. 2, 317--339
-              </li>
-    <li>
-        <b> Global estimates and energy identities for elliptic systems with antisymmetric potentials.</b> Joint with <a href='http://www.math.kit.edu/iana1/~lamm/'>Tobias Lamm</a> Comm. Partial Differential Equations 41 (2016), no. 4, 579--608
-    </li>
-    <li>
-        <b>Regularity at the free boundary for Dirac-harmonic maps from surfaces.</b> Joint with <a href='http://math.sjtu.edu.cn/faculty/show.php?id=147'>Miaomiao Zhu</a>  Calc. Var. Partial Differential Equations 55 (2016), no. 2, Art. 27, 30 pp
-              </li>
-    <li>
-        <b>Critical &part;&#772; problems in one complex dimension and some remarks on conformally invariant variational problems in two real dimensions.</b> Adv. Calc. Var. 7 (2014), no. 3, 353--378     
-    </li>
-    <li>
-       <b>Higher integrability for solutions to a system of critical elliptic PDE.</b> Methods. Appl. Anal., 21 (2014) No. 2, 221--240
-    </li> 
-    <li>
-       <b>Decay Estimates for Rivi&egrave;re's equation with applications to regularity and compactness.</b> Joint with <a href='http://homepages.warwick.ac.uk/~maseq/'>Peter Topping</a>. Trans. Amer. Math. Soc. 365 (2013), no. 5, 2317--2339 
-    </li>
-    <li>
-         <a href='http://wrap.warwick.ac.uk/50026/1/WRAP_THESIS_Sharp_2012.pdf'><b>Compensation Phenomena in Geometric Partial Differential Equations.</b></a> Ph.D Thesis 2012 
-    </li>
+      <img src="https://drbensharp.github.io/IMG_3.JPG" alt="">
+    </div>
+    <p>I’m an <a href="https://eps.leeds.ac.uk/maths/staff/5246/dr-ben-sharp-">Associate Professor in Mathematics</a> at the University of Leeds.
+    I study partial differential equations arising in geometry, particularly those associated with harmonic maps and their generalisations, minimal submanifolds and Willmore surfaces.</p>
+  </header>
+
+  <main>
+  <section class="pubs">
+    <h2>Publications</h2>
+    <p>Click a title to open the published article. You can also find my papers on
+      <a href="https://arxiv.org/search/math?searchtype=author&amp;query=Sharp%2C+B">arXiv</a> and
+      <a href="https://scholar.google.com/citations?user=CK4TbGgAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+    <ol reversed>
+      <li>
+        <a class="paper" href="https://doi.org/10.1090/proc/17506">A note on moving frames along Sobolev maps and the regularity of weakly harmonic maps</a>.
+        Joint with <a href="https://luigiappolloni.github.io/Luigi-Appolloni-s-Webpage/">Luigi Appolloni</a>. <cite>Proc. Amer. Math. Soc. 154 (2026), no. 3, 1121–1132.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1016/j.jfa.2026.111375">Index estimates for constant mean curvature surfaces in three-manifolds by energy comparison</a>.
+        Joint with <a href="https://lseem.xyz/">Luca Seemungal</a>. <cite>J. Funct. Anal. 290 (2026), no. 9, Art. 111375.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s00208-026-03566-7">Low-energy α-harmonic maps into the round sphere</a>.
+        <cite>Math. Ann. 396 (2026), no. 2, Art. 33.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1515/crelle-2022-0009">CMC hypersurfaces with bounded Morse index</a>.
+        Joint with <a href="http://www.math.utk.edu/~bourni/">Theodora Bourni</a> and <a href="https://nms.kcl.ac.uk/giuseppe.tinaglia/">Giuseppe Tinaglia</a>. <cite>J. Reine Angew. Math. 786 (2022), 175–203.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1353/ajm.2024.a937946">Łojasiewicz inequalities near simple bubble trees</a>.
+        Joint with <a href="https://sites.google.com/a/sns.it/andrea-malchiodi/home">Andrea Malchiodi</a> and <a href="https://www.maths.ox.ac.uk/people/melanie.rupflin">Melanie Rupflin</a>. <cite>Amer. J. Math. 146 (2024), no. 5, 1361–1397.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.5802/jep.102">Bubbling analysis and geometric convergence results for free boundary minimal surfaces</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a>, <a href="http://www.maths.qmul.ac.uk/~buzano/">Reto Buzano</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>J. Éc. polytech. Math. 6 (2019), 621–664.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s00526-021-02135-x">Geometric convergence results for closed minimal surfaces via bubbling analysis</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a>, <a href="http://www.maths.qmul.ac.uk/~buzano/">Reto Buzano</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>Calc. Var. Partial Differential Equations 61 (2022), no. 1, Art. 25.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s00526-017-1281-y">Compactness analysis for free boundary minimal hypersurfaces</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>Calc. Var. Partial Differential Equations 57 (2018), no. 1, Art. 22, 39 pp.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1090/proc/13833">A note on the index of closed minimal hypersurfaces of flat tori</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>Proc. Amer. Math. Soc. 146 (2018), no. 1, 335–344.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s00208-017-1549-8">Index estimates for free boundary minimal hypersurfaces</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>Math. Ann. 370 (2018), no. 3–4, 1063–1078.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.4310/jdg/1519959621">Comparing the Morse index and the first Betti number of minimal hypersurfaces</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>J. Differential Geom. 108 (2018), no. 3, 379–410.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1090/tran/7168">Qualitative and quantitative estimates for minimal hypersurfaces with bounded index and area</a>.
+        Joint with <a href="http://www.maths.qmul.ac.uk/~buzano/">Reto Buzano</a>. <cite>Trans. Amer. Math. Soc. 370 (2018), no. 6, 4373–4399.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s12220-015-9640-4">Compactness of the space of minimal hypersurfaces with bounded volume and <i>p</i>-th Jacobi eigenvalue</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/staff/L.Coelho-Ambrozio/">Lucas Ambrozio</a> and <a href="https://people.math.ethz.ch/~ac/contact">Alessandro Carlotto</a>. <cite>J. Geom. Anal. 26 (2016), no. 4, 2591–2601.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1090/proc/13628">Smooth compactness of <i>f</i>-minimal hypersurfaces with bounded <i>f</i>-index</a>.
+        Joint with <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?metodo=apresentar&amp;id=K4735580D3">Ezequiel Barbosa</a> and <a href="https://sites.google.com/site/yongweimath/">Yong Wei</a>. <cite>Proc. Amer. Math. Soc. 145 (2017), no. 11, 4945–4961.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.4310/jdg/1497405628">Compactness of minimal hypersurfaces with bounded index</a>.
+        <cite>J. Differential Geom. 106 (2017), no. 2, 317–339.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1080/03605302.2015.1116559">Global estimates and energy identities for elliptic systems with antisymmetric potentials</a>.
+        Joint with <a href="http://www.math.kit.edu/iana1/~lamm/">Tobias Lamm</a>. <cite>Comm. Partial Differential Equations 41 (2016), no. 4, 579–608.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1007/s00526-016-0960-4">Regularity at the free boundary for Dirac-harmonic maps from surfaces</a>.
+        Joint with <a href="http://math.sjtu.edu.cn/faculty/show.php?id=147">Miaomiao Zhu</a>. <cite>Calc. Var. Partial Differential Equations 55 (2016), no. 2, Art. 27, 30 pp.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1515/acv-2013-0001">Critical ∂̄ problems in one complex dimension and some remarks on conformally invariant variational problems in two real dimensions</a>.
+        <cite>Adv. Calc. Var. 7 (2014), no. 3, 353–378.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.4310/MAA.2014.v21.n2.a3">Higher integrability for solutions to a system of critical elliptic PDE</a>.
+        <cite>Methods Appl. Anal. 21 (2014), no. 2, 221–240.</cite>
+      </li>
+      <li>
+        <a class="paper" href="https://doi.org/10.1090/S0002-9947-2012-05671-6">Decay estimates for Rivière's equation, with applications to regularity and compactness</a>.
+        Joint with <a href="http://homepages.warwick.ac.uk/~maseq/">Peter Topping</a>. <cite>Trans. Amer. Math. Soc. 365 (2013), no. 5, 2317–2339.</cite>
+      </li>
     </ol>
-  </div> 
-  
-  <div class = 'talks'>
-  <h3>Recent and upcoming talks/academic visits</h3>
-  <ul>
-  <li>
-   Geometry, Exchanges and Perspectives. Institut Henri Poincar&eacute;, Paris.  October 12 - 14 2026  
-  </li>    
-  <li>
-   H-workshop, University of Granada. June 15 - 18 2026 
-  </li>    
-  <li>
-  Research in Pairs, Oberwolfach. April 12 - 17 2026  
-  </li>  
-  <li>
-    Geometry and Analysis Seminar, Oxford. February 16 2026
-  </li> 
-  <li>
-    ICTS Conference: Geometry and Analysis of Minimal Surfaces, August 25 - 29 2025
-  </li> 
-  <li>
-  ICMS workshop: Geometric Problems in Linear and Nonlinear PDEs, June 16 - 20 2025 - Unable to attend due to parental leave 
-  </li>  
-  <li>
-  Geometric Analysis Seminar, University of Magdeburg. December 18 2024 - Cancelled due to illness
-  </li>
-  <li>
-  Geometry Seminar, King's College London. November 26 2024
-  </li>
-  <li>
-  Scuola Normale Superiore di Pisa, academic visit and seminar. September 14 - 21 2024
-  </li>
-  <li>
-  Geometric Analysis and PDEs two-day event, University of Warwick. July 11 - 12 2024
-  </li>  
-  <li>
-  Analysis and Geometry Seminar, University of Bristol. March 14 2024
-  </li>
-  <li>
-    Conference in Conformal Geometry, Granada (IMAG). June 26 - 30 2023
-  </li>
-  <li>
-    Progress in Analysis: Challenges, Zeitgeist and Key Inspirations, University of Warsaw. February 13 - 17 2023
-  </li>
-  <li>
-   Pure Maths Colloquium, Durham University. Dec 5 2022    
-  </li>
-  <li>
-  Mean Curvature Flow and Related Topics, Queen Mary University of London. July 4 - 8 2022   
-  </li>
-  <li>
-  S&eacute;minaire de G&eacute;om&eacute;trie de l'universit&eacute; Paris. March 28 2022   
-  </li>
-  <li>
-  Spectral Geometry in the clouds. November 15 2021 
-  </li>
-  <li>
-  Analysis Seminar, University of Warwick. October 14 2021 
-  </li>
-  <li>
-  Joint UCL/Imperial Pure Analysis and PDE seminar. May 7 2021
-  </li>
-  <li>
-  Mathematics Departmental Colloquium at the University of Tennessee, Knoxville. February 19 2021
-  </li>
-  <li>
-  Differential Geometry Seminar, Universit&agrave; di Torino and Politecnico di Torino. February 9 2021
-  </li>
-  <li>
-  Leeds Analysis Webinar, Nov 4 2020
-  </li>
-  <li>
-  Warwick Analysis informal seminar, July 10 2020
-  </li>
-  <li>
-  Analysis and Geometry virtual seminar, Bristol. May 28 2020
-  </li>
-  <li>
-  MATRIX Program: Early Career Researchers Workshop on Geometric Analysis and PDEs. Creswick Campus, Melbourne University. January 13 - 24 2020 
-  </li>
-   <li>
- Analysis Seminar, Bath. November 14 2019 
-  </li>
-  <li>
-  Functional Analysis Seminar, Newcastle. October 22 2019
-  </li>
-  <li>
-  Geometry: exchanges and perspectives, Henri Poincar&eacute; Institute Paris. October 10 2019
-  </li>
-  <li>
- Leicester, Minimal surfaces workshop. September 2 -6 2019
-  </li>
-  <li>
-  Oberwolfach workshop: Partial Differential Equations. July 21 - 27 2019 
-  </li>
-  <li>
- Scuola Normale Superiore di Pisa, June 24 - 28 2019
-  </li>
-   <li>
-  University of Chicago, May 25 - 31 2019 
-  </li>
-  <li>
-  Young Functional Analysts Workshop, Leeds. April 3 - 5 2019
-  </li>
-  <li>
-  Analysis Seminar, Heriot-Watt. February 1 2019
-  </li>
-   <li>
-  UK-Japan Winter School, Leeds. January 7 - 10 2019
-  </li>
-  <li>
-  Variational methods in Geometry seminar, IAS Princeton. November 25 - December 6 2018
-  </li>
-  <li>
-  Min-workshop in minimal surfaces, Leicester. August 15 2018
-  </li>
-  <li>
-  Scuola Normale Superiore di Pisa, academic visit. July 23 - 27 2018 
-  </li>
-  <li>
-  Brussels-London Geometry seminar June 27 2018 
-  </li>
-  <li>
-  Organiser of: <a href='https://www.mfo.de/occasion/1821b/www_view'>Oberwolfach Seminar: Spectral estimates on non-compact manifolds and applications to geometry</a>, May 20 - 26 2018.  Any Ph. D. students or postdocs wishing to attend please apply directly to <a href='https://www.mfo.de/scientific-programme/meetings/oberwolfach-seminars'>MFO</a> by March 19 2018. Co-organisers <a href = 'http://home.mathematik.uni-freiburg.de/ngrosse/'>Nadine Gro&szlig;e</a> (Freiburg) and <a href= 'https://www.sns.it/ugov/persone/luciano-mari'>Luciano Mari</a> (Turin) 
-  </li>
-  <li>
-  Geometry seminar, Paris 7 University, March 26 2018 
-  </li>
-  <li>
-  Partial Differential Equations in Geometry and Physics, Tsinghua Sanya International Mathematics Forum (TSIMF). March 12 - 16 2018
-  </li>
-  <li>
-  Workshop on Minimal Surfaces, University of Granada. January 9 - 12 2018
-  </li>
-  <li>
-  Pure Maths Colloquium, University of Leicester, 21 November
-  </li>
-  <li>
-  Minisymposium on Nonlinear PDE in Analysis and Geometry, joint meeting of the German and Austrian mathematical society, University of Salzburg. September 11 - 15 2017 
-  </li>
-  <li>
-   Oberwolfach Workshop: Analysis, Geometry and Topology of Positive Scalar Curvature Metrics. August 6 - 12 2017
-  </li>
-   <li>
-   Oberwolfach Workshop: Partial Differential Equations. July 30 - August 5 2017
-  </li>
-   <li>
-   LMS workshop "Variational Methods in Submanifold Theory", University of York. May 30 - June 2 2017
-  </li>
-  <li>
-   Geometry, in honour of Mario Micallef's 60th birthday, University of Warwick. May 8 - 10 2017
-  </li>
-  <li>
-   Oxbridge PDE conference, Oxford university. March 20 - 21 2017
-  </li>
-<!--  <li>
+    <p><strong>PhD thesis</strong> (University of Warwick, 2012)<br>
+      <a href="https://wrap.warwick.ac.uk/id/eprint/50026/">Compensation phenomena in geometric partial differential equations</a>.</p>
+  </section>
+
+  <section class="talks">
+    <h2>Invited talks and academic visits</h2>
+    <ul>
+      <li>Invited speaker, <a href="https://sites.google.com/view/gfaunimi2027/workshop-2">Workshop on Local and Nonlocal Minimal Surfaces and Geometric Flows</a>, University of Milan, 1–5 March 2027.</li>
+      <li>Geometry, Exchanges and Perspectives. Institut Henri Poincar&eacute;, Paris. 12–14 October 2026.</li>
+      <li>H-workshop, University of Granada. 15–18 June 2026.</li>
+      <li>Research in Pairs, Oberwolfach. 12–17 April 2026.</li>
+      <li>Geometry and Analysis Seminar, Oxford. 16 February 2026.</li>
+      <li>ICTS Conference: Geometry and Analysis of Minimal Surfaces, Bengaluru, 25–29 August 2025.</li>
+      <li>ICMS workshop: Geometric Problems in Linear and Nonlinear PDEs, 16–20 June 2025 (unable to attend).</li>
+      <li>Geometric Analysis Seminar, University of Magdeburg. 18 December 2024 (cancelled).</li>
+      <li>Geometry Seminar, King's College London. 26 November 2024.</li>
+      <li>Scuola Normale Superiore di Pisa, academic visit and seminar. 14–21 September 2024.</li>
+      <li>Geometric Analysis and PDEs two-day event, University of Warwick. 11–12 July 2024.</li>
+      <li>Analysis and Geometry Seminar, University of Bristol. 14 March 2024.</li>
+      <li>Conference in Conformal Geometry, Granada (IMAG). 26–30 June 2023.</li>
+      <li>Progress in Analysis: Challenges, Zeitgeist and Key Inspirations, University of Warsaw. 13–17 February 2023.</li>
+      <li>Pure Maths Colloquium, Durham University. 5 December 2022.</li>
+      <li>Mean Curvature Flow and Related Topics, Queen Mary University of London. 4–8 July 2022 (unable to attend).</li>
+      <li>Séminaire de Géométrie, Paris. 28 March 2022.</li>
+      <li>Spectral Geometry in the clouds. 15 November 2021.</li>
+      <li>Analysis Seminar, University of Warwick. 14 October 2021.</li>
+      <li>Joint UCL/Imperial Pure Analysis and PDE seminar. 7 May 2021.</li>
+      <li>Mathematics Departmental Colloquium at the University of Tennessee, Knoxville. 19 February 2021.</li>
+      <li>Differential Geometry Seminar, Universit&agrave; di Torino and Politecnico di Torino. 9 February 2021.</li>
+      <li>Leeds Analysis Webinar, 4 November 2020.</li>
+      <li>Warwick Analysis informal seminar, 10 July 2020.</li>
+      <li>Analysis and Geometry virtual seminar, Bristol. 28 May 2020.</li>
+      <li>MATRIX Program: Early Career Researchers Workshop on Geometric Analysis and PDEs. Creswick Campus, Melbourne University. 13–24 January 2020.</li>
+      <li>Analysis Seminar, Bath. 14 November 2019.</li>
+      <li>Functional Analysis Seminar, Newcastle. 22 October 2019.</li>
+      <li>Geometry: exchanges and perspectives, Henri Poincar&eacute; Institute Paris. 10 October 2019.</li>
+      <li>Leicester, Minimal surfaces workshop. 2–6 September 2019.</li>
+      <li>Oberwolfach workshop: Partial Differential Equations. 21–27 July 2019.</li>
+      <li>Scuola Normale Superiore di Pisa, 24–28 June 2019.</li>
+      <li>University of Chicago, 25–31 May 2019.</li>
+      <li>Young Functional Analysts’ Workshop, Leeds. 3–5 April 2019.</li>
+      <li>Analysis Seminar, Heriot-Watt. 1 February 2019.</li>
+      <li>UK-Japan Winter School, Leeds. 7–10 January 2019.</li>
+      <li>Variational methods in Geometry seminar, IAS Princeton. 25 November – 6 December 2018.</li>
+      <li>Mini-workshop in minimal surfaces, Leicester. 15 August 2018.</li>
+      <li>Scuola Normale Superiore di Pisa, academic visit. 23–27 July 2018.</li>
+      <li>Brussels-London Geometry seminar 27 June 2018.</li>
+      <li>Co-organiser of the <a href='https://www.mfo.de/occasion/1821b/www_view'>Oberwolfach Seminar: Spectral estimates on non-compact manifolds and applications to geometry</a>, 20–26 May 2018, with <a href = 'http://home.mathematik.uni-freiburg.de/ngrosse/'>Nadine Gro&szlig;e</a> (Freiburg) and <a href= 'https://www.sns.it/ugov/persone/luciano-mari'>Luciano Mari</a> (Turin).</li>
+      <li>Geometry seminar, Paris 7 University, 26 March 2018.</li>
+      <li>Partial Differential Equations in Geometry and Physics, Tsinghua Sanya International Mathematics Forum (TSIMF). 12–16 March 2018.</li>
+      <li>Workshop on Minimal Surfaces, University of Granada. 9–12 January 2018.</li>
+      <li>Pure Maths Colloquium, University of Leicester, 21 November 2017.</li>
+      <li>Minisymposium on Nonlinear PDE in Analysis and Geometry, joint meeting of the German and Austrian mathematical society, University of Salzburg. 11–15 September 2017.</li>
+      <li>Oberwolfach Workshop: Analysis, Geometry and Topology of Positive Scalar Curvature Metrics. 6–12 August 2017.</li>
+      <li>Oberwolfach Workshop: Partial Differential Equations. 30 July – 5 August 2017.</li>
+      <li>LMS workshop "Variational Methods in Submanifold Theory", University of York. 30 May – 2 June 2017.</li>
+      <li>Geometry, in honour of Mario Micallef's 60th birthday, University of Warwick. 8–10 May 2017.</li>
+      <li>Oxbridge PDE Conference, University of Oxford, 2017.</li>
+    <!--<li>
   Geometry and Analysis seminar, Queen Mary University. February 7 2017
   </li>
   <li>
@@ -478,20 +343,17 @@ Seminar on Geometric Analysis October 14 2014 and academic visit October 6 - 17 
   Warwick postgraduate seminar. 10 March 2010
   </li> -->
   </ul>
-  </div>   
-  
-  <div class = 'teaching'>
-  <h3> Teaching </h3> 
-  <ul>
-  <li>
-  MATH3414 Analytic Solutions of Partial Differential Equations, University of Leeds, Semester 1 2020-25 
-  </li>
-  <li>
-  MATH3225 Topology, University of Leeds, Semester 2 2017-20 
-  </li>
-  <li>
-  MA3G1 Theory of PDE, University of Warwick 2016-2017 
-  <!--<br>Find the full set of notes <a href="Theory_of_PDE_17.pdf">here.</a>
+  </section>
+
+  <section class="teaching">
+    <h2>Teaching</h2>
+    <p>In 2026/27 I’m teaching <a href="https://catalogue.leeds.ac.uk/Module/UG/MATH/3130/202627">MATH3130 Differential Geometry</a> at Leeds in Semester 2.</p>
+    <p>Previous courses</p>
+    <ul>
+      <li>MATH3414 Analytic Solutions of Partial Differential Equations, University of Leeds, Semester 1, 2020/21–2025/26.</li>
+      <li>MATH3225 Topology, University of Leeds, Semester 2, 2018–2020.</li>
+      <li>MA3G10 Theory of PDE, University of Warwick, 2017–2018.
+      <!--<br>Find the full set of notes <a href="Theory_of_PDE_17.pdf">here.</a>
   <br>
   The problem sheets will appear below: 
   <br> 
@@ -506,10 +368,9 @@ Seminar on Geometric Analysis October 14 2014 and academic visit October 6 - 17 
   <a href="PDE_problems5.pdf">Problem Sheet Five.</a>
   <br>
   <a href="PDE_problems6.pdf">Problem Sheet Six.</a> -->
-  </li>
-  <li>
-  M4P51 Riemannian Geometry, Imperial College 2013-2015
-  <!--<br>
+      </li>
+      <li>M4P51/M5P51 Riemannian Geometry, Imperial College London, 2014–2016.
+      <!--<br>
   You can find the notes <a href="RG_2015.pdf">here</a>, which now contain a brief course overview in chapter 7.  The problem sheets will appear below (now containing solutions to some of the problems): 
   <br> 
   <a href="RGproblems_1.pdf">Problem Sheet One.</a>
@@ -517,58 +378,55 @@ Seminar on Geometric Analysis October 14 2014 and academic visit October 6 - 17 
   <a href="RGproblems_2.pdf">Problem Sheet Two.</a>
   <br>
   <a href="RGproblems_3.pdf">Problem Sheet Three.</a>  -->
-  </li>
-  <li>
-  Co-lecturer for postgraduate course MA608 Topics in Geometric Analysis at the University of Warwick 2008-2012 
-  </li>
-  <li>
-  Teaching assistant for either MA3G1 Theory of PDE or MA4A2 Advanced PDE at the University of Warwick (one per year) 2008-2012
-  </li>
-  </ul>
-  </div>
-  
-  <div class = 'events'>
-<h3> Seminars and events I have co-organised </h3>
-<ul>
-<li>January 6-9 2026 <a href='https://pde-geometry-analysis.github.io/'>ICMS Winter School: PDE in Geometry and Analysis</a></li>
-<li>BIRS-Okanagan (Kelowna, British Columbia) workshop <a href='http://www.birs.ca/events/2023/5-day-workshops/23w5049'>"Non-linear critical point theory in analysis and geometry"</a> Co-organisers: Jingyi Chen, Elena M&auml;der-Baumdicker, Tobias Lamm. August 6 - 11 2023 </li>
-<li> Co-organiser of the  <a href='https://drbenlambert.github.io/GeometrySeminar.html'>Geometry and Analysis seminar, University of Leeds 2023-24.</a> 
-</li>
-<li>
-<a href= 'past_seminar.html' target = '_self'>Previous</a> Analysis seminars at Leeds I have organised 
-</li>
-<li>
-Chair of the <!--<a href='BMC.html'>Analysis Sessions</a>--> Analysis Sessions at the <a href='https://sites.google.com/site/bmcbamc2020/'>British Mathematical Colloquium</a>, Glasgow, April 6 - 9 2021. 
-</li> 
-<li>
-<a href='https://sites.google.com/view/nbfas/home'>North British Functional Analysis Seminar</a>, November 20 2020. 
-</li>
-<li><a href='https://www.mfo.de/occasion/1821b/www_view'>Oberwolfach Seminar: Spectral estimates on non-compact manifolds and applications to geometry</a>, May 20 - 26 2018. Any Ph. D. students or postdocs wishing to attend please apply directly to <a href='https://www.mfo.de/scientific-programme/meetings/oberwolfach-seminars'>MFO</a> by March 19 2018. Co-organisers <a href = 'http://home.mathematik.uni-freiburg.de/ngrosse/'>Nadine Gro&szlig;e</a> (Freiburg) and <a href= 'https://www.sns.it/ugov/persone/luciano-mari'>Luciano Mari</a> (SNS Pisa) 
-</li>
-<li>
-<a href='https://www2.warwick.ac.uk/fac/sci/maths/research/events/seminars/areas/analysis/'>Analysis seminar</a>, University of Warwick 2017 (third term)
-</li>
-<li>
-<a href='http://geometry.ma.ic.ac.uk/gaseminar/'>Geometry and Analysis seminar</a>, Imperial College London 2013 - 2014 
-</li>
-<li>
-<a href='http://www2.warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/geom_anal/juniorseminar/'>Junior "WIC" (Warwick-Imperial-Cambridge) Geometric Analysis Seminar</a>, University of Warwick December 9 - 10 2013 
-</li>
-<li> <a href="Untitled 2.pdf">Junior "WIC" Geometric Analysis seminar</a>, London Mathematics Society, December 12th 2014
-</ul>
-</div>
+      </li>
+      <li>Co-lecturer for MA608 Topics in Geometric Analysis, University of Warwick, 2008–2012.</li>
+      <li>Teaching assistant for MA3G1 Theory of PDE and MA4A2 Advanced PDE, University of Warwick, 2008–2012.</li>
+      <li>Small-group supervisor for first- and second-year mathematics students, University of Warwick, 2007–2010.</li>
+    </ul>
+  </section>
 
-<div class = 'events'>
-<h3> Grants and Awards </h3>
-<ul>
-<li> EPSRC grant "Nonlinear critical point theory near singular solutions" (&pound;369,185) March 2023 - February 2026 
-</li>
-<li>
-Annual Internal project for young researchers, Scuola Normale Superiore di Pisa, (&euro;5,000) 2015 - 2016 
-</li>
-</ul>
-</div>
+  <section class="supervision" id="supervision">
+    <h2>Supervision</h2>
+    <p><strong>Postdoctoral researchers</strong><br>
+      <a href="https://luigiappolloni.github.io/Luigi-Appolloni-s-Webpage/">Luigi Appolloni</a> and
+      <a href="https://www.ryanoloughlin.co.uk/home">Ryan O’Loughlin</a></p>
+    <p><strong>PhD students</strong><br>
+      <a href="https://lseem.xyz/">Luca Seemungal</a>,
+      <a href="https://andrew-m-roberts.github.io/">Andrew Roberts</a> and
+      Will Kim</p>
+    <p>PhD projects I’ve supervised at Leeds include work on index estimates for constant mean curvature surfaces and on bubbling analysis and regularity theory for elliptic systems. I also supervise MSc and MMath projects in analysis and geometry.</p>
+  </section>
+
+  <section class="events">
+    <h2>Seminars and events I have co-organised</h2>
+    <ul>
+      <li><a href="https://pde-geometry-analysis.github.io/">ICMS Winter School: PDE in Geometry and Analysis</a>, 6–9 January 2026. Lead organiser, with Luigi Appolloni and Luca Seemungal.</li>
+      <li>Leeds Geometric Analysis reading seminar, since 2023.</li>
+      <li><a href="https://drbenlambert.github.io/GeometrySeminar.html">Geometry and Analysis Seminar</a>, University of Leeds, 2023–2024.</li>
+      <li><a href="https://www.birs.ca/events/2023/5-day-workshops/23w5049">Non-linear critical point theory in analysis and geometry</a>, BIRS–Okanagan, Kelowna, British Columbia, 6–11 August 2023. Lead organiser, with Jingyi Chen, Elena Mäder-Baumdicker and Tobias Lamm.</li>
+      <li>Chair of the analysis sessions at the <a href="https://sites.google.com/site/bmcbamc2020/">British Mathematical Colloquium</a>, Glasgow, 6–9 April 2021.</li>
+      <li><a href="https://sites.google.com/view/nbfas/home">North British Functional Analysis Seminar</a>, online, 20 November 2020, with Evgenios Kakariadis. I’ve represented Leeds at the seminar since 2018.</li>
+      <li><a href="https://drbensharp.github.io/past_seminar.html">Past analysis seminars at Leeds</a>, which I’ve helped organise since 2018.</li>
+      <li><a href="https://www.mfo.de/occasion/1821b/www_view">Oberwolfach Seminar: Spectral estimates on non-compact manifolds and applications to geometry</a>, 20–26 May 2018, with <a href="http://home.mathematik.uni-freiburg.de/ngrosse/">Nadine Große</a> and <a href="https://www.sns.it/ugov/persone/luciano-mari">Luciano Mari</a>.</li>
+      <li><a href="https://www2.warwick.ac.uk/fac/sci/maths/research/events/seminars/areas/analysis/">Analysis Seminar</a>, University of Warwick, third term, 2017.</li>
+      <li><a href="https://drbensharp.github.io/Untitled%202.pdf">Junior WIC Geometric Analysis Seminar</a>, London Mathematical Society, 12 December 2014.</li>
+      <li><a href="http://geometry.ma.ic.ac.uk/gaseminar/">Geometry and Analysis Seminar</a>, Imperial College London, 2013–2014.</li>
+      <li><a href="http://www2.warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/geom_anal/juniorseminar/">Junior Warwick–Imperial–Cambridge Geometric Analysis Seminar</a>, University of Warwick, 9–10 December 2013.</li>
+    </ul>
+  </section>
+
+  <section class="events">
+    <h2>Grants and awards</h2>
+    <ul>
+      <li>EPSRC New Investigator Award, <a href="https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/W026597/1">Nonlinear critical point theory near singular solutions</a> (EP/W026597/1), 2023–2026. I led this project, which received approximately £369,000 in funding (full economic cost approximately £450,000). The award supported a three-year postdoctoral position.</li>
+      <li>London Mathematical Society grant for the analysis session at the British Mathematical Colloquium, 2020 (£2,000). The grant was returned when the event moved online.</li>
+      <li>Fellow of the Higher Education Academy, 2018.</li>
+      <li>Annual internal project for young researchers, Scuola Normale Superiore di Pisa, 2015–2016 (€5,000).</li>
+    </ul>
+  </section>
+  </main>
 </body>
 </html>
+
 
 
